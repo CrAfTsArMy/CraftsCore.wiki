@@ -2,5 +2,5 @@
 
 # Setup
 > You can implement the CraftsCore using Maven and Gradle 
-> Maven: [Click here]
-> Gradle: [Click here]
+> Maven: [Click Here](https://github.com/CrAfTsArMy/CraftsCore/wiki/Introduction)
+> Gradle: [Click Here](https://github.com/CrAfTsArMy/CraftsCore/wiki/Introduction)
