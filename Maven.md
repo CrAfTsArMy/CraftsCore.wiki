@@ -1,0 +1,39 @@
+```xml
+<repositories>
+  ...
+  <repository>
+    <id>jitpack.io</id>
+    <url>https://jitpack.io</url>
+  </repository>
+  <repository> 
+    <id>jcenter</id>
+    <url>https://jcenter.bintray.com</url>
+    <name>jcenter-bintray</name>
+  </repository>
+</repositories>
+```
+```xml
+<dependencies>
+  ...
+  <dependency>
+    <groupId>com.github.CrAfTsArMy</groupId>
+    <artifactId>CraftsCore</artifactId>
+    <version>v3.3-SNAPSHOT</version>
+  </dependency>
+  <dependency>
+    <groupId>com.squareup.okhttp3</groupId>
+    <artifactId>okhttp</artifactId>
+    <version>4.9.3</version>
+  </dependency>
+  <dependency>
+    <groupId>com.google.code.gson</groupId>
+    <artifactId>gson</artifactId>
+    <version>2.9.0</version>
+  </dependency>
+  <dependency>
+    <groupId>mysql</groupId>
+    <artifactId>mysql-connector-java</artifactId>
+    <version>8.0.29</version>
+  </dependency>
+</dependencies>
+```
