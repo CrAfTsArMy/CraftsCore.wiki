@@ -1,5 +1,3 @@
-# Introduction
-
 # Setup
 ## Maven
 ```xml
