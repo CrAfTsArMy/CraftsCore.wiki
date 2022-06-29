@@ -1,1 +1,1 @@
-Welcome to the CraftsCore wiki!
+### Setup
